@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecomm Store</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <nav id="main-navbar" class="navbar">
+
+        <div class="nav-logo">Trend<span>Shop</span></div>
+
+        <ul class="nav-links">
+
+            <li><a href="shop.html" class="nav-item">Shop All</a></li>
+            <li><a href="categories.html" class="nav-item active">Categories</a></li>
+            <li><a href="orders.html" class="nav-item">My Orders</a></li>
+        </ul>
+
+        <div class="nav-actions">
+
+            <button id="login-btn" class="btn-secondary">Login</button>
+            <button id="cta-btn" class="btn-primary">View Cart (0)</button>
+        </div>
+    </nav>
+
+    <div class="marquee-container">
+        <div class="marquee-content">
+            <span>🚚 Free Shipping on orders over $50!</span>
+            <span>🔥 Flash Sale: 50% OFF on all Summer Collections</span>
+            <span>💎 Premium Quality Guaranteed | 30-Day Easy Returns</span>
+            <span>💳 Pay safely with Credit Card, UPI, or PayPal</span>
+        </div>
+    </div>
+
+    <section id="categories-section">
+        <div class="categories-container">
+            <!-- This is the wrapper that handles the alignment -->
+            <div class="categories-list" id="categories-list">
+
+                <div class="category-item active">
+                    <a href="#" class="category-link">All Categories</a>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="products">
+        <div class="products-container" id="products-container">
+                <div class="loader-class">
+                    <span class="loader"></span>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+
+    <script src="index.js"></script>
+    <script src="category.js"></script>
+    <script src="products.js"></script>
+
+</body>
+
+</html>
